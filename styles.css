@@ -1,0 +1,26 @@
+
+:root{--ok:#0a7f2e;--bad:#b00020;}
+*{box-sizing:border-box}body{font-family:system-ui,Segoe UI,Arial,sans-serif;margin:0;background:#f6f7fb;color:#111}
+.container{max-width:1100px;margin:24px auto;padding:0 16px}
+.header{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px}
+.brand{display:flex;align-items:center;gap:12px}
+.brand img{height:36px}
+button{border:1px solid #c8c8d0;background:white;border-radius:10px;padding:8px 12px;cursor:pointer}
+button.primary{background:#111;color:#fff;border-color:#111}
+button.secondary{background:#eef0f6}
+select,input,textarea{width:100%;padding:10px;border-radius:10px;border:1px solid #d5d6db;background:#fff}
+textarea{resize:vertical}
+h3{margin:8px 0}
+.card{background:#fff;border:1px solid #e5e6eb;border-radius:14px;padding:14px;margin:10px 0}
+.table{width:100%;border-collapse:separate;border-spacing:0 8px}
+.table th{text-align:left;color:#666;font-weight:600}
+.table td input{width:100%}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+.col-12{flex:0 0 100%}.col-8{flex:0 0 66%}.col-4{flex:0 0 32%}.col-3{flex:0 0 24%}
+.small{font-size:12px;color:#666}
+.info{background:#eef7ff;border:1px solid #cfe4ff;color:#184a8b;padding:8px 12px;border-radius:10px;margin-bottom:8px}
+.warn{background:#fff7e6;border:1px solid #ffe0a8;color:#8b5a18;padding:8px 12px;border-radius:10px;margin-bottom:8px}
+.grid-6{display:grid;grid-template-columns:repeat(6,1fr);gap:8px}
+.badge{border:1px solid #e1e1e8;border-radius:10px;padding:6px 10px;background:#fff;font-size:13px}
+.flex{display:flex;gap:8px}
+.right{justify-content:flex-end}
